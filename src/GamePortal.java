@@ -37,7 +37,7 @@ public class GamePortal {
     public static void loadGames() {
         games.clear();
         games.add(new numGame(0,100, false));
-        //games.add(new StoreGame());
+        //games.add(new CardGame());
         games.add(new Quiz());
     }
 
